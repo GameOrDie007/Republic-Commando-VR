@@ -1,6 +1,6 @@
 # Star Wars Republic Commando VR
 
-![Republic Commando VR](docs/images/header.jpg)
+![Star Wars Republic Commando VR](docs/images/header.jpg)
 
 The 2005 Star Wars Republic Commando in a PC VR headset, the whole campaign, by Game Or Die. You look out through Delta
 Three-Eight's visor with the helmet HUD in stereo around you, and Delta Squad goes where you point. No headset on? The game
@@ -16,7 +16,7 @@ plays flat, as before.
 ## Install
 
 1. Download `Republic-Commando-VR-1.0-PCVR.zip` from the
-   [latest release](https://github.com/GameOrDie007/Republic-Commando-VR/releases/latest) and unzip it anywhere.
+   [latest release](https://github.com/GameOrDie007/Star-Wars-Republic-Commando-VR/releases/latest) and unzip it anywhere.
 2. Double-click `Setup.bat`. It finds your game by itself (every Steam library, GOG, the usual folders). If it does not, drag
    the game's folder onto the window. The mod goes in first, then Setup downloads the HD textures (941 MB, once; 1.9 GB on the
    drive). The game plays without them too.
