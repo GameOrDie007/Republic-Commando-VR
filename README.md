@@ -15,7 +15,7 @@ plays flat, as before.
 
 ## Install
 
-1. Download `Republic-Commando-VR-1.0.1-PCVR.zip` from the
+1. Download `Republic-Commando-VR-1.0.2-PCVR.zip` from the
    [latest release](https://github.com/GameOrDie007/Star-Wars-Republic-Commando-VR/releases/latest) and unzip it anywhere.
 2. Double-click `Setup.bat`. It finds your game by itself (every Steam library, GOG, the usual folders). If it does not, drag
    the game's folder onto the window. The mod goes in first, then Setup downloads the HD textures (941 MB, once; 1.9 GB on the
